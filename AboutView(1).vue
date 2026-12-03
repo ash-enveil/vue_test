@@ -96,20 +96,20 @@ const stu:Student={
   "stuNo":"stu001",
   "stuName":"张三",
   "stuAge":20,
-  "stuAddress":"新乡",
+  "stuAddress":"北京",
   "stuSex":"M"
 }
 const stus:Student[]=[
-  {stuNo:'stu001',stuAge:18,stuName:'zhangsan',stuAddress:'xinxiang',"stuSex":"M"},
-  {stuNo:'stu002',stuAge:20,stuName:'zhangsan',stuAddress:'xinxiang',"stuSex":"F"},
-  {stuNo:'stu003',stuAge:25,stuName:'zhangsan',stuAddress:'xinxiang',"stuSex":"M"},
-  {stuNo:'stu004',stuAge:16,stuName:'zhangsan',stuAddress:'xinxiang',"stuSex":"F"},
-  {stuNo:'stu005',stuAge:18,stuName:'zhangsan',stuAddress:'xinxiang',"stuSex":"M"},
-  {stuNo:'stu006',stuAge:20,stuName:'zhangsan',stuAddress:'xinxiang',"stuSex":"F"},
-  {stuNo:'stu007',stuAge:28,stuName:'zhangsan',stuAddress:'xinxiang',"stuSex":"M"},
-  {stuNo:'stu008',stuAge:20,stuName:'zhangsan',stuAddress:'xinxiang',"stuSex":"F"},
-  {stuNo:'stu009',stuAge:19,stuName:'zhangsan',stuAddress:'xinxiang',"stuSex":"M"},
-  {stuNo:'stu010',stuAge:18,stuName:'zhangsan',stuAddress:'xinxiang',"stuSex":"F"},
+  {stuNo:'stu001',stuAge:18,stuName:'zhangsan',stuAddress:'beijing',"stuSex":"M"},
+  {stuNo:'stu002',stuAge:20,stuName:'zhangsan',stuAddress:'beijing',"stuSex":"F"},
+  {stuNo:'stu003',stuAge:25,stuName:'zhangsan',stuAddress:'beijing',"stuSex":"M"},
+  {stuNo:'stu004',stuAge:16,stuName:'zhangsan',stuAddress:'beijing',"stuSex":"F"},
+  {stuNo:'stu005',stuAge:18,stuName:'zhangsan',stuAddress:'beijing',"stuSex":"M"},
+  {stuNo:'stu006',stuAge:20,stuName:'zhangsan',stuAddress:'beijing',"stuSex":"F"},
+  {stuNo:'stu007',stuAge:28,stuName:'zhangsan',stuAddress:'beijing',"stuSex":"M"},
+  {stuNo:'stu008',stuAge:20,stuName:'zhangsan',stuAddress:'beijing',"stuSex":"F"},
+  {stuNo:'stu009',stuAge:19,stuName:'zhangsan',stuAddress:'beijing',"stuSex":"M"},
+  {stuNo:'stu010',stuAge:18,stuName:'zhangsan',stuAddress:'beijing',"stuSex":"F"},
 ]
 const stusTemp = ref([])
 const my_init=()=>{
